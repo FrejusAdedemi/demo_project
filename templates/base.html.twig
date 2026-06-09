@@ -19,6 +19,19 @@
         {% endif %}
     </head>
     <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="{{ path('app_home') }}">Accueil</a></li>
+                    <li><a href="{{ path('app_movies_list') }}">Films</a></li>
+                    <li><a href="{{ path('app_about') }}">À propos</a></li>
+                </ul>
+            </nav>
+        </header>
         {% block body %}{% endblock %}
+
+        <footer>
+            <p>&copy; {{ "now"|date("Y") }} My Symfony App</p>
+        </footer>
     </body>
 </html>

@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block body %}
+    <h1>Accueil</h1>
+    <h2>Bienvenue {{ name }} sur votre page d'accueil !</h2>
+
+    {% if age >= 18 %}
+        <p>Vous êtes majeur.</p>
+    {% else %}
+        <p>Vous n'êtes pas majeur.</p>
+    {% endif %}
+    
+{% endblock %}
